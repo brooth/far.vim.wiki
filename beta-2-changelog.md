@@ -15,6 +15,7 @@
 * --limit param (g:far#limit global var)
 * range support
 ![range](https://cloud.githubusercontent.com/assets/9823254/20861697/e1b311bc-b9af-11e6-815f-1bf3a4b33378.gif)
+* removed Fardo confirmation 
 * closing preview window disables auto preview
 * remapped preview scrolling to c-j/c-k
 * removed jump setting, always open in far window
